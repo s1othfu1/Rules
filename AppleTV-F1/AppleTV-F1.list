@@ -1,0 +1,20 @@
+# NAME: AppleTV-F1
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: F1 补充规则（F1 TV 官网/App 及登录、直播域名），配合 AppleTV.list 使用。
+#       在 Surge 配置中用 RULE-SET 指向策略组「Apple TV」（美区出口）。
+# 来源：Sweiry/Rules Surge/formula1.list + F1 官网实测域名
+
+# F1 官网 / App
+DOMAIN-SUFFIX,formula1.com
+DOMAIN-SUFFIX,f1.com
+DOMAIN-SUFFIX,f1tv.com
+
+# 账号登录与页面资源
+DOMAIN,assets.pingone.eu
+DOMAIN,orchestrate-api.pingone.eu
+DOMAIN,jssdk.opin.media
+DOMAIN,f1-api-cdn.opin.media
+
+# F1 TV 直播 CDN
+DOMAIN,f1prodlive.akamaized.net
