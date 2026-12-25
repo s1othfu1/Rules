@@ -1,0 +1,6 @@
+# NAME: Apple-DevDownload
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: 苹果开发者下载与 iOS 模拟器运行时，走 Proxies。当前仅 Mac 引用。
+DOMAIN-SUFFIX,devimages-cdn.apple.com
+DOMAIN-SUFFIX,download.developer.apple.com

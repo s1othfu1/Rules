@@ -1,0 +1,6 @@
+# NAME: SEAGM
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: SEAGM 直连。策略 DIRECT。
+DOMAIN-SUFFIX,seagm.com
+DOMAIN-SUFFIX,seagmcdn.com

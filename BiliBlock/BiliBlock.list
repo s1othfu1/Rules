@@ -1,0 +1,9 @@
+# NAME: BiliBlock
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: 哔哩哔哩 PCDN 屏蔽。策略 REJECT。当前仅 Mac 引用，iOS 配置保留注释。
+DOMAIN-WILDCARD,*pcdn*.biliapi.net
+DOMAIN-SUFFIX,mcdn.bilivideo.cn
+DOMAIN-SUFFIX,mcdn.bilivideo.com
+DOMAIN-SUFFIX,szbdyd.com
+DOMAIN-SUFFIX,mountaintoys.cn

@@ -1,0 +1,7 @@
+# NAME: OpenAI-Extra
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: OpenAI/ChatGPT 自建补充域名。需排在 Download 规则之前，策略 ChatGPT。
+DOMAIN-SUFFIX,oaiusercontent.com
+DOMAIN-SUFFIX,oaistatsig.com
+DOMAIN-SUFFIX,chatgpt.livekit.cloud

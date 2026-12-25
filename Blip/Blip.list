@@ -1,0 +1,6 @@
+# NAME: Blip
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: Blip 文件传输直连，避免握手和传输经过代理。策略 DIRECT。
+DOMAIN-SUFFIX,blip.net
+DOMAIN-KEYWORD,blip

@@ -1,0 +1,5 @@
+# NAME: PCGame-Direct
+# AUTHOR: self-maintained
+# UPDATED: 2026-12-25
+# DESC: PC 游戏自建直连规则。策略 DIRECT。当前仅 Mac 引用；EA 使用第三方远程表，不并入。
+DOMAIN-SUFFIX,prod.live.svc.gearsofwar.net
